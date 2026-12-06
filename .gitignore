@@ -1,0 +1,12 @@
+logs
+*.log
+npm-debug.log*
+node_modules
+dist
+dist-ssr
+publish
+*.local
+auto-imports.d.ts
+.vscode/*
+.idea
+.DS_Store
